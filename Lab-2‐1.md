@@ -1,0 +1,1 @@
+every switch starts connecting at 0/1 with the first pc on the network and setting the ip for the connection gives it a name to be pinged by.
