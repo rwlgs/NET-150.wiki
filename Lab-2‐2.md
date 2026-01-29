@@ -1,0 +1,1 @@
+MAC addresses are the unique identifier for devices on networks. To get your MAC address you need to do ipconfig /all. Wireshark is a network traffic capture tool it is used to see what data is being sent to and from the device it is running on. To find packets of a certain protocol you can use the filter tool by searching for the protocol type.
