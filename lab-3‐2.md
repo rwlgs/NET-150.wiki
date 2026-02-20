@@ -1,0 +1,1 @@
+In this lab I pinged a vm and used wireshark on both vms to capture the traffic and compare.
